@@ -89,4 +89,4 @@ AWS infrastructure implementation is the next phase.
 
 ## Author
 
-Vai vaishnavi Potdar
+Vaishnavi Potdar
